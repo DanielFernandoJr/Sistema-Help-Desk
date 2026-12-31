@@ -1,0 +1,9 @@
+public enum Categoria{
+	HARDWARE,
+	SOFTWARE,
+	REDE,
+	IMPRESSORA,
+	EMAIL,
+	CONTA,
+	OUTRA
+}
